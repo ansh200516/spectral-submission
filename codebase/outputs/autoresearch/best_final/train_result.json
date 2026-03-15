@@ -1,0 +1,16 @@
+{
+  "best_val_mse": 0.061889137008360455,
+  "best_epoch": 1,
+  "epochs_ran": 1,
+  "elapsed_sec": 120.3962070941925,
+  "num_parameters": 2758785,
+  "device": "mps",
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.06643557647114114,
+      "val_mse": 0.061889137008360455
+    }
+  ],
+  "checkpoint_path": "outputs/autoresearch/best_final/checkpoints/best.pt"
+}

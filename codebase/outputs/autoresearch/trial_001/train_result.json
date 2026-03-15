@@ -1,0 +1,41 @@
+{
+  "best_val_mse": 0.06193649644653002,
+  "best_epoch": 6,
+  "epochs_ran": 6,
+  "elapsed_sec": 95.13643908500671,
+  "num_parameters": 4610689,
+  "device": "mps",
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.14377842750400305,
+      "val_mse": 0.0633282760779063
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.06489643082022667,
+      "val_mse": 0.06232505664229393
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.06336483328292768,
+      "val_mse": 0.06202325349052747
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.06278125414003928,
+      "val_mse": 0.061956947669386864
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.06248509092256427,
+      "val_mse": 0.06194010687371095
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.062450356471041836,
+      "val_mse": 0.06193649644653002
+    }
+  ],
+  "checkpoint_path": "outputs/autoresearch/trial_001/checkpoints/best.pt"
+}
